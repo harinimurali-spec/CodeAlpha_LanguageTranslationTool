@@ -1,5 +1,6 @@
 from io import BytesIO
 
+import requests
 import streamlit as st
 from deep_translator import GoogleTranslator
 from gtts import gTTS
@@ -38,3 +39,4 @@ if st.button("Translate"):
                 st.audio(audio.getvalue(), format="audio/mp3")
             except Exception:
                 st.info("Audio isn't available for this text.")
+                
